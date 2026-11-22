@@ -97,22 +97,18 @@
 
 # 🗂️ **Featured Projects**
 
-- 
 
+📝 **Agentic AI for Maritime Freight Pricing and Route Optimization**  
+<a href="https://github.com/Rohitha970/Agentic-FreightHub">GitHub Repo → Freight Pricing and Route Optimization</a>
 
 🛒 **Lalitha Groceries**  
 <a href="https://github.com/Rohitha970/Lalitha_Groceries">GitHub Repo → Lalitha Groceries</a>
 
-📝 **Smart Quiz Application**  
-<a href="https://github.com/Rohitha970/smart-quiz-application">GitHub Repo → Quiz Application</a>
+🏠 **House Price Prediction Web App**
+<a href="https://github.com/Rohitha970/Houseprice">GitHub Repo → House Price Prediction</a>
 
 🏨 **Lalitha Grand Hotel**  
 <a href="https://github.com/Rohitha970/Lalitha-Grand-Hotel">GitHub Repo → Lalitha Grand Hotel</a>
-
-🏠 **House Price Prediction Web App**
-
-<a href="https://github.com/Rohitha970/Houseprice">GitHub Repo → House Price Prediction</a>
-
 
 
 # 👀 **Profile Views**
