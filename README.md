@@ -105,6 +105,7 @@
 <a href="https://github.com/Rohitha970/Lalitha_Groceries">GitHub Repo → Lalitha Groceries</a>
 
 🏠 **House Price Prediction Web App**
+
 <a href="https://github.com/Rohitha970/Houseprice">GitHub Repo → House Price Prediction</a>
 
 🏨 **Lalitha Grand Hotel**  
