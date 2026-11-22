@@ -109,7 +109,7 @@
 <a href="https://github.com/Rohitha970/Houseprice">GitHub Repo → House Price Prediction</a>
 
 🏨 **Lalitha Grand Hotel**  
-<a href="https://github.com/Rohitha970/Lalitha-Grand-Hotel">GitHub Repo → Lalitha Grand Hotel</a>
+<a href="https://github.com/Rohitha970/Lalitha_GrandHotel">GitHub Repo → Lalitha Grand Hotel</a>
 
 
 # 👀 **Profile Views**
